@@ -21,7 +21,8 @@ class InstagramVideoDownloader:
 
   async def download_video(self, shortcode: str):
     """
-    Downloads an Instagram Reel with the specified resolution.
+    Downloads an Instagrapip install --break-system-packages yt_dlp
+m Reel with the specified resolution.
 
     :param shortcode: The Instagram Reel shortcode.
     :return: Filename if successful, or None if failed.
@@ -30,8 +31,6 @@ class InstagramVideoDownloader:
     output_template = str(self.download_dir / f"{shortcode}.%(ext)s")
 
     ydl_opts = {
-      "username": "beenzer_app",
-      "password": "BeenzerApp23!",
       "quiet": not self.debug,  # Suppress output if debug is False
       "format": f"bv*[height={self.resolution}]+ba/b[height={self.resolution}]/b[ext=mp4]",  # Best match for resolution
       "outtmpl": output_template,
@@ -78,7 +77,7 @@ class InstagramVideoDownloader:
 
 if __name__ == "__main__":
   instagram_shortcodes = []
-  with open('reels2.json', 'r') as file:
+  with open('reels3.json', 'r') as file:
     instagram_shortcodes = json.load(file)
 
   resolution = 480
