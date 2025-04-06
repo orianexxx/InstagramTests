@@ -1,0 +1,215 @@
+2025-04-04 11:04:03,192 - INFO - FastAPI application is starting...
+2025-04-04 11:04:16,688 - ERROR - Failed to download C9xJBzmpr3N: [0;31mERROR:[0m Unable to rename file: [Errno 2] No such file or directory: 'tmp/monitored/C9xJBzmpr3N.mp4.part' -> 'tmp/monitored/C9xJBzmpr3N.mp4'
+2025-04-04 11:04:16,689 - INFO - Downloaded: C_nhVqyi8fd.mp4
+2025-04-04 11:04:16,690 - INFO - Downloaded: C9xJBzmpr3N.mp4
+2025-04-04 11:04:16,690 - INFO - Downloaded: C_x0t11MdRc.mp4
+2025-04-04 11:04:16,690 - INFO - Downloaded: DAGK8Y_yOTD.mp4
+2025-04-04 11:04:16,691 - INFO - Downloaded: C_8dpZPSVRJ.mp4
+2025-04-04 11:04:16,691 - INFO - Downloaded: C_-x2G4uSaE.mp4
+2025-04-04 11:04:16,692 - INFO - Downloaded: C9xJBzmpr3N.mp4
+2025-04-04 11:04:16,694 - INFO - Downloaded: C_zS2fpIV7U.mp4
+2025-04-04 11:04:16,695 - INFO - Downloaded: C9xJBzmpr3N.mp4
+2025-04-04 11:04:16,696 - INFO - Downloaded: C9__wgWon_g.mp4
+2025-04-04 11:04:16,696 - INFO - Downloaded: C8447_uybjG.mp4
+2025-04-04 11:04:16,696 - INFO - Downloaded: C_P0qe2pzqZ.mp4
+2025-04-04 11:04:16,697 - INFO - Downloaded: C_We99hNrMZ.mp4
+2025-04-04 11:04:16,697 - INFO - Downloaded: C4nm4Y_tLE8.mp4
+2025-04-04 11:04:16,697 - INFO - Downloaded: C_x0t11MdRc.mp4
+2025-04-04 11:04:16,697 - INFO - Downloaded: C8MVw0bNu3S.mp4
+2025-04-04 11:04:16,698 - INFO - Downloaded: Coun64XqYe_.mp4
+2025-04-04 11:04:16,698 - INFO - Downloaded: C_skc_woSO2.mp4
+2025-04-04 11:04:16,698 - INFO - Downloaded: C8MOls6AQ9b.mp4
+2025-04-04 11:04:16,698 - INFO - Downloaded: C_x0t11MdRc.mp4
+2025-04-04 11:04:16,698 - INFO - Downloaded: CdgGp_Cl575.mp4
+2025-04-04 11:04:16,699 - INFO - Downloaded: C_x0t11MdRc.mp4
+2025-04-04 11:04:16,699 - ERROR - Failed to download C_skc_woSO2: [0;31mERROR:[0m Unable to rename file: [Errno 2] No such file or directory: 'tmp/monitored/C_skc_woSO2.mp4.part' -> 'tmp/monitored/C_skc_woSO2.mp4'
+2025-04-04 11:04:16,699 - INFO - Downloaded: C_x0t11MdRc.mp4
+2025-04-04 11:04:16,699 - ERROR - Failed to download DAIKRmkKMj-: [0;31mERROR:[0m [Instagram] DAIKRmkKMj-: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+2025-04-04 11:04:16,700 - INFO - Downloaded: CmroRfCokHl.mp4
+2025-04-04 11:04:16,700 - INFO - Downloaded: Cy3mcimBB-Y.mp4
+2025-04-04 11:04:16,700 - INFO - Downloaded: C__Cze2vOh5.mp4
+2025-04-04 11:04:16,700 - INFO - Downloaded: CdlarhPgLIC.mp4
+2025-04-04 11:04:16,701 - INFO - Downloaded: C9nFY4UPaOa.mp4
+2025-04-04 11:04:16,701 - INFO - Downloaded: CyZLPc6umca.mp4
+2025-04-04 11:04:16,701 - INFO - Downloaded: CqqCfr-uovy.mp4
+2025-04-04 11:04:16,701 - INFO - Downloaded: Cyc3dS3J39z.mp4
+2025-04-04 11:04:16,701 - INFO - Downloaded: C0QsoKxNgqW.mp4
+2025-04-04 11:04:16,718 - INFO - Downloaded: Cxfqd6aITPH.mp4
+2025-04-04 11:04:16,728 - INFO - Downloaded: C_oA419Ahaw.mp4
+2025-04-04 11:04:16,733 - INFO - Downloaded: CqqX-JysCSw.mp4
+2025-04-04 11:04:16,741 - ERROR - Failed to download Cxfqd6aITPH: [0;31mERROR:[0m Unable to rename file: [Errno 2] No such file or directory: 'tmp/monitored/Cxfqd6aITPH.mp4.part' -> 'tmp/monitored/Cxfqd6aITPH.mp4'
+2025-04-04 11:04:16,819 - ERROR - Failed to download Cxfqd6aITPH: [0;31mERROR:[0m Unable to rename file: [Errno 2] No such file or directory: 'tmp/monitored/Cxfqd6aITPH.mp4.part' -> 'tmp/monitored/Cxfqd6aITPH.mp4'
+2025-04-04 11:04:16,834 - INFO - Downloaded: C92oHF_x5Ji.mp4
+2025-04-04 11:04:16,917 - ERROR - Failed to download Cw0YHtdJ5AE: [0;31mERROR:[0m [Instagram] Cw0YHtdJ5AE: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+2025-04-04 11:04:16,957 - INFO - Downloaded: C-7mspUNx01.mp4
+2025-04-04 11:04:17,076 - INFO - Downloaded: C9eyHGERXqs.mp4
+2025-04-04 11:04:17,103 - INFO - Downloaded: CyUKjw7oGss.mp4
+2025-04-04 11:04:17,277 - ERROR - Failed to download CxsrFh0MxCm: [0;31mERROR:[0m [Instagram] CxsrFh0MxCm: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+2025-04-04 11:04:17,293 - ERROR - Failed to download C9eyHGERXqs: [0;31mERROR:[0m Unable to rename file: [Errno 2] No such file or directory: 'tmp/monitored/C9eyHGERXqs.mp4.part' -> 'tmp/monitored/C9eyHGERXqs.mp4'
+2025-04-04 11:04:17,365 - ERROR - Failed to download CytCMbRsZUh: [0;31mERROR:[0m [Instagram] CytCMbRsZUh: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+2025-04-04 11:04:17,454 - INFO - Downloaded: CyQjuArMlpi.mp4
+2025-04-04 11:04:17,675 - INFO - Downloaded: CrAuk4mIiNw.mp4
+2025-04-04 11:04:17,787 - INFO - Downloaded: C0HNtWzI1lU.mp4
+2025-04-04 11:04:17,883 - INFO - Downloaded: Curo8R8Iebu.mp4
+2025-04-04 11:04:18,589 - INFO - Downloaded: CwQLL_CIplP.mp4
+2025-04-04 11:04:18,774 - INFO - Downloaded: CvsLW_rKS_s.mp4
+2025-04-04 11:04:18,822 - INFO - Downloaded: Cvu1GBpKt4N.mp4
+2025-04-04 11:04:18,949 - INFO - Downloaded: C-YP9fBxPnA.mp4
+2025-04-04 11:04:18,980 - INFO - Downloaded: CzWaORPoi5I.mp4
+2025-04-04 11:04:19,307 - INFO - Downloaded: C_Vzgp2MRHw.mp4
+2025-04-04 11:04:19,499 - INFO - Downloaded: CxYSi_YiMrs.mp4
+2025-04-04 11:04:20,026 - INFO - Downloaded: CojCwU3Og4x.mp4
+2025-04-04 11:04:20,365 - INFO - Downloaded: C8cBIirsLr7.mp4
+2025-04-04 11:04:20,639 - INFO - Downloaded: C7_roR8hvpv.mp4
+2025-04-04 11:04:20,872 - INFO - Downloaded: CoVVYaTjwiW.mp4
+2025-04-04 11:04:20,952 - INFO - Downloaded: C8zi57ioM2G.mp4
+2025-04-04 11:04:21,249 - INFO - Downloaded: C-XLWtLMxiF.mp4
+2025-04-04 11:04:21,340 - INFO - Downloaded: C93J490xs_9.mp4
+2025-04-04 11:04:21,389 - INFO - Downloaded: C8DYCErhbet.mp4
+2025-04-04 11:04:21,532 - INFO - Downloaded: C8DYCErhbet.mp4
+2025-04-04 11:04:21,691 - INFO - Downloaded: C8are02oDSr.mp4
+2025-04-04 11:04:21,702 - ERROR - Failed to download C8are02oDSr: [0;31mERROR:[0m Unable to rename file: [Errno 2] No such file or directory: 'tmp/monitored/C8are02oDSr.mp4.part' -> 'tmp/monitored/C8are02oDSr.mp4'
+2025-04-04 11:04:22,077 - INFO - Downloaded: C760zmlNF1c.mp4
+2025-04-04 11:04:22,112 - INFO - Downloaded: C-Nn20-oIaO.mp4
+2025-04-04 11:04:22,113 - ERROR - Failed to download C760zmlNF1c: [0;31mERROR:[0m Unable to rename file: [Errno 2] No such file or directory: 'tmp/monitored/C760zmlNF1c.mp4.part' -> 'tmp/monitored/C760zmlNF1c.mp4'
+2025-04-04 11:04:22,187 - INFO - Downloaded: C20dNLcygmJ.mp4
+2025-04-04 11:04:22,549 - ERROR - Failed to download C760zmlNF1c: [0;31mERROR:[0m Unable to rename file: [Errno 2] No such file or directory: 'tmp/monitored/C760zmlNF1c.mp4.part' -> 'tmp/monitored/C760zmlNF1c.mp4'
+2025-04-04 11:04:22,777 - INFO - Downloaded: C-oUiEMP7pM.mp4
+2025-04-04 11:04:23,044 - ERROR - Failed to download C4f8y1VNM92: [0;31mERROR:[0m [Instagram] C4f8y1VNM92: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+2025-04-04 11:04:23,227 - ERROR - Failed to download C-Lx-2lxc-z: [0;31mERROR:[0m [Instagram] C-Lx-2lxc-z: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+2025-04-04 11:04:23,384 - INFO - Downloaded: C6baY95NeQl.mp4
+2025-04-04 11:04:23,438 - INFO - Downloaded: C88LcOpIUQz.mp4
+2025-04-04 11:04:23,523 - INFO - Downloaded: C80lYmROdiA.mp4
+2025-04-04 11:04:23,633 - ERROR - Failed to download C8Xg2oRv2_b: [0;31mERROR:[0m [Instagram] C8Xg2oRv2_b: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+2025-04-04 11:04:23,750 - INFO - Downloaded: C28n6EXrtqf.mp4
+2025-04-04 11:04:23,787 - INFO - Downloaded: C8DYCErhbet.mp4
+2025-04-04 11:04:24,032 - INFO - Downloaded: C760zmlNF1c.mp4
+2025-04-04 11:04:24,322 - INFO - Downloaded: C3zxD1DMVIf.mp4
+2025-04-04 11:04:24,485 - INFO - Downloaded: C-uewd2uL-K.mp4
+2025-04-04 11:04:24,507 - INFO - Downloaded: C5-o8_FLYJ3.mp4
+2025-04-04 11:04:24,606 - INFO - Downloaded: C9yMW81p0dk.mp4
+2025-04-04 11:04:25,193 - INFO - Downloaded: C_skc_woSO2.mp4
+2025-04-04 11:04:25,552 - INFO - Downloaded: C9nKBu-Oi-o.mp4
+2025-04-04 11:04:25,582 - INFO - Downloaded: C3zqgYvtKUP.mp4
+2025-04-04 11:04:25,626 - INFO - Downloaded: C6Z58kZLlq-.mp4
+2025-04-04 11:04:25,796 - INFO - Downloaded: C_zS2fpIV7U.mp4
+2025-04-04 11:04:25,908 - INFO - Downloaded: C-qB62QMjQp.mp4
+2025-04-04 11:04:26,329 - INFO - Downloaded: C3zqgYvtKUP.mp4
+2025-04-04 11:04:26,417 - INFO - Downloaded: C3gOXhMNW2Z.mp4
+2025-04-04 11:04:26,602 - INFO - Downloaded: C-Y-lT-tHRk.mp4
+2025-04-04 11:04:26,641 - INFO - Downloaded: CyfbqyhM_Bn.mp4
+2025-04-04 11:04:26,800 - INFO - Downloaded: C9xJBzmpr3N.mp4
+2025-04-04 11:04:26,818 - INFO - Downloaded: DAGK8Y_yOTD.mp4
+2025-04-04 11:04:26,931 - INFO - Downloaded: C_nhVqyi8fd.mp4
+2025-04-04 11:04:26,935 - ERROR - Failed to download C9xJBzmpr3N: [0;31mERROR:[0m Unable to rename file: [Errno 2] No such file or directory: 'tmp/watched/C9xJBzmpr3N.mp4.part' -> 'tmp/watched/C9xJBzmpr3N.mp4'
+2025-04-04 11:04:27,753 - INFO - Downloaded: C8YcwFuMA9g.mp4
+2025-04-04 11:04:28,160 - INFO - Downloaded: C_8dpZPSVRJ.mp4
+2025-04-04 11:04:28,327 - INFO - Downloaded: C_-x2G4uSaE.mp4
+2025-04-04 11:04:28,636 - INFO - Downloaded: C8MVw0bNu3S.mp4
+2025-04-04 11:04:28,841 - INFO - Downloaded: C_x0t11MdRc.mp4
+2025-04-04 11:04:29,595 - INFO - Downloaded: C9__wgWon_g.mp4
+2025-04-04 11:04:29,840 - INFO - Downloaded: Cyos7ryupuW.mp4
+2025-04-04 11:04:29,980 - INFO - Downloaded: CdgGp_Cl575.mp4
+2025-04-04 11:04:30,112 - INFO - Downloaded: CdlarhPgLIC.mp4
+2025-04-04 11:04:30,238 - INFO - Downloaded: C8MOls6AQ9b.mp4
+2025-04-04 11:04:30,352 - INFO - Downloaded: C9xJBzmpr3N.mp4
+2025-04-04 11:04:30,384 - INFO - Downloaded: CmroRfCokHl.mp4
+2025-04-04 11:04:30,503 - INFO - Downloaded: C8447_uybjG.mp4
+2025-04-04 11:04:30,538 - INFO - Downloaded: C_zS2fpIV7U.mp4
+2025-04-04 11:04:30,642 - INFO - Downloaded: CzY_ejEIEuv.mp4
+2025-04-04 11:04:30,862 - INFO - Downloaded: C_P0qe2pzqZ.mp4
+2025-04-04 11:04:31,156 - INFO - Downloaded: C4nm4Y_tLE8.mp4
+2025-04-04 11:04:32,266 - INFO - Downloaded: C_skc_woSO2.mp4
+2025-04-04 11:04:32,392 - INFO - Downloaded: C_We99hNrMZ.mp4
+2025-04-04 11:04:32,792 - INFO - Downloaded: CyZLPc6umca.mp4
+2025-04-04 11:04:33,282 - INFO - Downloaded: C9xJBzmpr3N.mp4
+2025-04-04 11:04:33,300 - INFO - Downloaded: Cxfqd6aITPH.mp4
+2025-04-04 11:04:33,565 - ERROR - Failed to download CzY_ejEIEuv: [0;31mERROR:[0m Unable to rename file: [Errno 2] No such file or directory: 'tmp/monitored/CzY_ejEIEuv.mp4.part' -> 'tmp/monitored/CzY_ejEIEuv.mp4'
+2025-04-04 11:04:33,770 - INFO - Downloaded: C_x0t11MdRc.mp4
+2025-04-04 11:04:33,835 - ERROR - Failed to download Cxfqd6aITPH: [0;31mERROR:[0m Unable to rename file: [Errno 2] No such file or directory: 'tmp/watched/Cxfqd6aITPH.mp4.part' -> 'tmp/watched/Cxfqd6aITPH.mp4'
+2025-04-04 11:04:34,354 - ERROR - Failed to download C_skc_woSO2: [0;31mERROR:[0m Unable to rename file: [Errno 2] No such file or directory: 'tmp/watched/C_skc_woSO2.mp4.part' -> 'tmp/watched/C_skc_woSO2.mp4'
+2025-04-04 11:04:34,552 - INFO - Downloaded: C_x0t11MdRc.mp4
+2025-04-04 11:04:34,861 - INFO - Downloaded: C_x0t11MdRc.mp4
+2025-04-04 11:04:35,045 - INFO - Downloaded: Cy3mcimBB-Y.mp4
+2025-04-04 11:04:35,098 - INFO - Downloaded: Cyd-sH-tcNt.mp4
+2025-04-04 11:04:35,459 - INFO - Downloaded: C_x0t11MdRc.mp4
+2025-04-04 11:04:35,519 - INFO - Downloaded: Coun64XqYe_.mp4
+2025-04-04 11:04:35,582 - ERROR - Failed to download DAIKRmkKMj-: [0;31mERROR:[0m [Instagram] DAIKRmkKMj-: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+2025-04-04 11:04:35,725 - INFO - Downloaded: C0QsoKxNgqW.mp4
+2025-04-04 11:04:35,950 - INFO - Downloaded: C9nFY4UPaOa.mp4
+2025-04-04 11:04:36,013 - ERROR - Failed to download Cyd-sH-tcNt: [0;31mERROR:[0m Unable to rename file: [Errno 2] No such file or directory: 'tmp/monitored/Cyd-sH-tcNt.mp4.part' -> 'tmp/monitored/Cyd-sH-tcNt.mp4'
+2025-04-04 11:04:36,155 - INFO - Downloaded: Cyc3dS3J39z.mp4
+2025-04-04 11:04:36,260 - INFO - Downloaded: C__Cze2vOh5.mp4
+2025-04-04 11:04:36,339 - INFO - Downloaded: C9eyHGERXqs.mp4
+2025-04-04 11:04:36,639 - INFO - Downloaded: C_oA419Ahaw.mp4
+2025-04-04 11:04:36,683 - ERROR - Failed to download Cxfqd6aITPH: [0;31mERROR:[0m Unable to rename file: [Errno 2] No such file or directory: 'tmp/watched/Cxfqd6aITPH.mp4.part' -> 'tmp/watched/Cxfqd6aITPH.mp4'
+2025-04-04 11:04:36,744 - ERROR - Failed to download Cw0YHtdJ5AE: [0;31mERROR:[0m [Instagram] Cw0YHtdJ5AE: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+2025-04-04 11:04:36,967 - INFO - Downloaded: C-7mspUNx01.mp4
+2025-04-04 11:04:37,026 - INFO - Downloaded: CqqCfr-uovy.mp4
+2025-04-04 11:04:37,107 - INFO - Downloaded: CrAuk4mIiNw.mp4
+2025-04-04 11:04:37,299 - ERROR - Failed to download Cyd-sH-tcNt: [0;31mERROR:[0m Unable to rename file: [Errno 2] No such file or directory: 'tmp/monitored/Cyd-sH-tcNt.mp4.part' -> 'tmp/monitored/Cyd-sH-tcNt.mp4'
+2025-04-04 11:04:37,299 - INFO - Download Summary: {'total_videos': 106, 'success': 88, 'errors': ['C9xJBzmpr3N', 'C_skc_woSO2', 'Cxfqd6aITPH', 'Cxfqd6aITPH', 'C9eyHGERXqs', 'DAIKRmkKMj-', 'Cw0YHtdJ5AE', 'CxsrFh0MxCm', 'CytCMbRsZUh', 'C760zmlNF1c', 'C8are02oDSr', 'C760zmlNF1c', 'C8Xg2oRv2_b', 'C4f8y1VNM92', 'C-Lx-2lxc-z', 'Cyd-sH-tcNt', 'Cyd-sH-tcNt', 'CzY_ejEIEuv'], 'downloaded_in_secs': 34.11}
+2025-04-04 11:04:37,351 - INFO - Downloaded: CqqX-JysCSw.mp4
+2025-04-04 11:04:37,374 - INFO - Downloaded: C92oHF_x5Ji.mp4
+2025-04-04 11:04:37,418 - INFO - Downloaded: CyUKjw7oGss.mp4
+2025-04-04 11:04:37,510 - ERROR - Failed to download C9eyHGERXqs: [0;31mERROR:[0m Unable to rename file: [Errno 2] No such file or directory: 'tmp/watched/C9eyHGERXqs.mp4.part' -> 'tmp/watched/C9eyHGERXqs.mp4'
+2025-04-04 11:04:37,693 - ERROR - Failed to download CytCMbRsZUh: [0;31mERROR:[0m [Instagram] CytCMbRsZUh: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+2025-04-04 11:04:37,707 - INFO - Downloaded: CyQjuArMlpi.mp4
+2025-04-04 11:04:37,880 - INFO - Downloaded: CvsLW_rKS_s.mp4
+2025-04-04 11:04:37,999 - INFO - Downloaded: Curo8R8Iebu.mp4
+2025-04-04 11:04:38,161 - ERROR - Failed to download CxsrFh0MxCm: [0;31mERROR:[0m [Instagram] CxsrFh0MxCm: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+2025-04-04 11:04:38,326 - INFO - Downloaded: CxYSi_YiMrs.mp4
+2025-04-04 11:04:38,565 - INFO - Downloaded: CwQLL_CIplP.mp4
+2025-04-04 11:04:38,880 - INFO - Downloaded: C0HNtWzI1lU.mp4
+2025-04-04 11:04:39,151 - INFO - Downloaded: C-YP9fBxPnA.mp4
+2025-04-04 11:04:39,467 - INFO - Downloaded: CoVVYaTjwiW.mp4
+2025-04-04 11:04:39,479 - INFO - Downloaded: CzWaORPoi5I.mp4
+2025-04-04 11:04:39,599 - INFO - Downloaded: C8cBIirsLr7.mp4
+2025-04-04 11:04:39,611 - INFO - Downloaded: C8DYCErhbet.mp4
+2025-04-04 11:04:39,781 - INFO - Downloaded: C93J490xs_9.mp4
+2025-04-04 11:04:39,885 - INFO - Downloaded: C8are02oDSr.mp4
+2025-04-04 11:04:39,895 - INFO - Downloaded: CojCwU3Og4x.mp4
+2025-04-04 11:04:40,052 - INFO - Downloaded: C-oUiEMP7pM.mp4
+2025-04-04 11:04:40,330 - INFO - Downloaded: C-XLWtLMxiF.mp4
+2025-04-04 11:04:40,555 - INFO - Downloaded: C-Nn20-oIaO.mp4
+2025-04-04 11:04:40,753 - INFO - Downloaded: C8DYCErhbet.mp4
+2025-04-04 11:04:40,802 - INFO - Downloaded: C_Vzgp2MRHw.mp4
+2025-04-04 11:04:41,148 - INFO - Downloaded: C7_roR8hvpv.mp4
+2025-04-04 11:04:41,492 - INFO - Downloaded: C8are02oDSr.mp4
+2025-04-04 11:04:41,704 - INFO - Downloaded: C8zi57ioM2G.mp4
+2025-04-04 11:04:41,729 - INFO - Downloaded: C5-o8_FLYJ3.mp4
+2025-04-04 11:04:41,782 - INFO - Downloaded: Cvu1GBpKt4N.mp4
+2025-04-04 11:04:41,818 - INFO - Downloaded: C20dNLcygmJ.mp4
+2025-04-04 11:04:41,986 - INFO - Downloaded: C-Y-lT-tHRk.mp4
+2025-04-04 11:04:42,079 - INFO - Downloaded: C88LcOpIUQz.mp4
+2025-04-04 11:04:42,142 - INFO - Downloaded: C6baY95NeQl.mp4
+2025-04-04 11:04:42,460 - ERROR - Failed to download C8Xg2oRv2_b: [0;31mERROR:[0m [Instagram] C8Xg2oRv2_b: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+2025-04-04 11:04:42,488 - INFO - Downloaded: C760zmlNF1c.mp4
+2025-04-04 11:04:42,751 - INFO - Downloaded: C9nKBu-Oi-o.mp4
+2025-04-04 11:04:42,787 - ERROR - Failed to download C4f8y1VNM92: [0;31mERROR:[0m [Instagram] C4f8y1VNM92: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+2025-04-04 11:04:42,909 - INFO - Downloaded: C28n6EXrtqf.mp4
+2025-04-04 11:04:42,976 - INFO - Downloaded: C-uewd2uL-K.mp4
+2025-04-04 11:04:43,115 - INFO - Downloaded: C8DYCErhbet.mp4
+2025-04-04 11:04:43,189 - ERROR - Failed to download C760zmlNF1c: [0;31mERROR:[0m Unable to rename file: [Errno 2] No such file or directory: 'tmp/watched/C760zmlNF1c.mp4.part' -> 'tmp/watched/C760zmlNF1c.mp4'
+2025-04-04 11:04:43,363 - INFO - Downloaded: C760zmlNF1c.mp4
+2025-04-04 11:04:43,388 - ERROR - Failed to download C-Lx-2lxc-z: [0;31mERROR:[0m [Instagram] C-Lx-2lxc-z: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+2025-04-04 11:04:43,671 - INFO - Downloaded: C3zxD1DMVIf.mp4
+2025-04-04 11:04:43,909 - INFO - Downloaded: C3gOXhMNW2Z.mp4
+2025-04-04 11:04:44,014 - INFO - Downloaded: C6Z58kZLlq-.mp4
+2025-04-04 11:04:44,170 - INFO - Downloaded: C9yMW81p0dk.mp4
+2025-04-04 11:04:44,203 - INFO - Downloaded: C80lYmROdiA.mp4
+2025-04-04 11:04:44,261 - INFO - Downloaded: C8YcwFuMA9g.mp4
+2025-04-04 11:04:44,322 - INFO - Downloaded: C_skc_woSO2.mp4
+2025-04-04 11:04:44,601 - INFO - Downloaded: C3zqgYvtKUP.mp4
+2025-04-04 11:04:44,701 - ERROR - Failed to download C760zmlNF1c: [0;31mERROR:[0m Unable to rename file: [Errno 2] No such file or directory: 'tmp/watched/C760zmlNF1c.mp4.part' -> 'tmp/watched/C760zmlNF1c.mp4'
+2025-04-04 11:04:44,748 - INFO - Downloaded: C-qB62QMjQp.mp4
+2025-04-04 11:04:45,231 - INFO - Downloaded: C3zqgYvtKUP.mp4
+2025-04-04 11:04:45,301 - INFO - Downloaded: Cyos7ryupuW.mp4
+2025-04-04 11:04:46,260 - INFO - Downloaded: C_zS2fpIV7U.mp4
+2025-04-04 11:04:46,441 - INFO - Downloaded: Cyd-sH-tcNt.mp4
+2025-04-04 11:04:47,104 - INFO - Downloaded: Cyd-sH-tcNt.mp4
+2025-04-04 11:04:47,445 - INFO - Downloaded: CzY_ejEIEuv.mp4
+2025-04-04 11:04:47,733 - ERROR - Failed to download Cyd-sH-tcNt: [0;31mERROR:[0m Unable to rename file: [Errno 2] No such file or directory: 'tmp/watched/Cyd-sH-tcNt.mp4.part' -> 'tmp/watched/Cyd-sH-tcNt.mp4'
+2025-04-04 11:04:47,754 - INFO - Downloaded: CyfbqyhM_Bn.mp4
+2025-04-04 11:04:48,362 - ERROR - Failed to download CzY_ejEIEuv: [0;31mERROR:[0m Unable to rename file: [Errno 2] No such file or directory: 'tmp/watched/CzY_ejEIEuv.mp4.part' -> 'tmp/watched/CzY_ejEIEuv.mp4'
+2025-04-04 11:04:48,362 - INFO - Download Summary: {'total_videos': 106, 'success': 90, 'errors': ['C9xJBzmpr3N', 'C_skc_woSO2', 'Cxfqd6aITPH', 'Cxfqd6aITPH', 'C9eyHGERXqs', 'DAIKRmkKMj-', 'Cw0YHtdJ5AE', 'CxsrFh0MxCm', 'CytCMbRsZUh', 'C760zmlNF1c', 'C760zmlNF1c', 'C8Xg2oRv2_b', 'C4f8y1VNM92', 'C-Lx-2lxc-z', 'Cyd-sH-tcNt', 'CzY_ejEIEuv'], 'downloaded_in_secs': 45.17}
